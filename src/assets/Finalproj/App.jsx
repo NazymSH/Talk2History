@@ -12,7 +12,7 @@ import Reels from "./Reels";
 import MapPage from "./MapPage";
 import Login from "./Login";
 import InterestingPage from "./InterestingPage";
-import TrueFalseGame from "./TrueFalsegame";
+import TrueFalseGame from "./TrueFalseGame";
 import AnswePage from "./AnswerPage";
 import ProtectedRoute from './ProtectedRoute'
 import Book from './Book'
