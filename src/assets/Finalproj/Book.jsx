@@ -133,47 +133,41 @@ function App() {
   const [selectedBook, setSelectedBook] = useState(null);
  
 
-  const handleAddBook = () => {
-    if (!newBook.title || !newBook.author || !newBook.cover || !newBook.content) return;
+  // const handleAddBook = () => {
+  //   if (!newBook.title || !newBook.author || !newBook.cover || !newBook.content) return;
 
-    const newBookWithId = {
-      ...newBook,
-      id: books.length + 1
-    };
+  //   const newBookWithId = {
+  //     ...newBook,
+  //     id: books.length + 1
+  //   };
 
-    setBooks([...books, newBookWithId]);
+  //   setBooks([...books, newBookWithId]);
     
-  };
+  // };
 
 
   return (
     <div className="app">
-     
-     
       {!selectedBook ? (
-
         <>
-          <Link to="/Chatpage" >
+       <Link to="/Chatpage" >
        <img src="https://cdn-icons-png.freepik.com/512/3114/3114883.png" alt="" width={40} height={40} />
       </Link>
-        
-        
-         <div className="booksall">
-          
-          <img  src={img} alt="" />
-      <div className="bottom-left"> <h3>Тұлғалар әлеміне тереңірек үңілгіңіз келсе – бұл бөлім сіз үшін! Мұнда әр тұлға туралы жазылған танымдық кітаптар мен олардың өз шығармалары ұсынылады.</h3></div>
-  <div className="top-left"> <img src="https://www.nicepng.com/png/full/6-61578_open-book-history-clipart.png" alt=""/><span>BOOKS</span> </div>
-      </div>
+      <div className="booksall">
+       <img  src={img} alt="" />
+         <div className="bottom-left"> <h3>Тұлғалар әлеміне тереңірек үңілгіңіз келсе – бұл бөлім сіз үшін! Мұнда әр тұлға туралы жазылған танымдық кітаптар мен олардың өз шығармалары ұсынылады.</h3></div>
+           <div className="top-left"> <img src="https://www.nicepng.com/png/full/6-61578_open-book-history-clipart.png" alt=""/><span>BOOKS</span> </div>
+       </div>
       <div className="new-arrivals-header">
-  <img
-    src="https://cdn-icons-png.flaticon.com/512/5988/5988242.png"
-    alt=""
-    width={50}
-    height={50}
-  />
-  <span>New arrivals</span>
-</div>
-          <div className="book-list">
+          <img
+         src="https://cdn-icons-png.flaticon.com/512/5988/5988242.png"
+         alt=""
+         width={50}
+         height={50}
+         />
+            <span>New arrivals</span>
+      </div>
+       <div className="book-list">
             {books.map((book) => (
               <div key={book.id} className="book-card" onClick={() => setSelectedBook(book)}>
                 <img src={book.cover} alt={book.title} width={150} height={250}/>

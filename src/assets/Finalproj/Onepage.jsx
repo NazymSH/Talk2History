@@ -1,5 +1,6 @@
 
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import "./Onepage.css";
 
 const timelineData = [
@@ -15,6 +16,19 @@ const timelineData = [
       },
     ],
   },
+  {
+  year: 1910,
+  events: [
+    {
+      person: "Бауыржан Момышұлы",
+      event: "Туған жылы, Алматы облысы",
+      media: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Baurzhan_Momyshuly_1942.jpg/220px-Baurzhan_Momyshuly_1942.jpg",
+      description:
+        "Бауыржан Момышұлы — қазақтың ұлы әскери қолбасшысы, батыр, Кеңес Одағының батыры. Ол Ұлы Отан соғысында ерекше ерлік көрсеткен және өзінің тактикалық шеберлігімен танымал болды.",
+    },
+  ],
+},
+
   {
     year: 1867,
     events: [
@@ -160,6 +174,91 @@ const timelineData = [
       }
     ],
   },
+{
+  year: 1922,
+  events: [
+    {
+      person: "Маншүк Мәметова",
+      event: "Туған жылы, Қызылорда облысы",
+      media: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Manshuk_Mametova_1943.jpg/220px-Manshuk_Mametova_1943.jpg",
+      description:
+        "Маншүк Мәметова — қазақтың тұңғыш әйел-қаһарманы, Ұлы Отан соғысында ерлікпен шайқасқан жауынгер.",
+    },
+  ],
+},
+{
+  year: -540,  
+  events: [
+    {
+      person: "Томирис",
+      event: "Қаһарлы скиф патшайымы",
+      media: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Tomyris.jpg/220px-Tomyris.jpg",
+      description:
+        "Томирис — ежелгі сак тайпаларының патшайымы, жауларымен ерлікпен күрескен тарихи тұлға.",
+    },
+  ],
+},
+{
+  year: 1931,
+  events: [
+    {
+      person: "Мұқағали Мақатаев",
+      event: "Туған жылы, Жамбыл облысы",
+      media: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mukagali_Makatayev_1.jpg/220px-Mukagali_Makatayev_1.jpg",
+      description:
+        "Мұқағали Мақатаев — қазақтың көрнекті ақыны, лирик, ұлттық поэзияның дамуына зор үлес қосқан талант.",
+    },
+  ],
+},
+{
+  year: 872,
+  events: [
+    {
+      person: "Әл-Фараби",
+      event: "Туған жылы, Отырар өңірі",
+      media: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Al-Farabi_2.jpg/220px-Al-Farabi_2.jpg",
+      description:
+        "Әл-Фараби — ұлы философ, математик және ғалым, ислам әлемінің тұңғыш энциклопедисі.",
+    },
+  ],
+},
+{
+  year: 950,
+  events: [
+    {
+      person: "Әл-Фараби",
+      event: "Өлімі және мұрасы",
+      media: null,
+      description:
+        "Әл-Фараби қайтыс болды, бірақ оның философия және ғылымға қосқан үлесі ұрпаққа мәңгілік сабақ болып қалды.",
+    },
+  ],
+},
+{
+  year: 1899,
+  events: [
+    {
+      person: "Қаныш Сәтпаев",
+      event: "Туған жылы, Семей облысы",
+      media: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kanysh_Satpayev_1957.jpg/220px-Kanysh_Satpayev_1957.jpg",
+      description:
+        "Қаныш Сәтпаев — қазақтың тұңғыш академигі, геолог, Қазақстандағы пайдалы қазбаларды зерттеуші ғалым.",
+    },
+  ],
+},
+{
+  year: 1964,
+  events: [
+    {
+      person: "Қаныш Сәтпаев",
+      event: "Өлімі және ғылыми мұрасы",
+      media: null,
+      description:
+        "Қаныш Сәтпаев дүниеден өтті, бірақ оның геология ғылымына қосқан үлесі Қазақстанның дамуында маңызды болды.",
+    },
+  ],
+},
+
 
   
 ];
@@ -168,16 +267,20 @@ const timelineData = [
 export default function OnePage() {
   const [selectedYear, setSelectedYear] = useState("");
 
-  // Қол жетімді жылдар тізімі (year-ларды сорттаймыз)
+  
   const years = timelineData.map((item) => item.year).sort((a, b) => a - b);
 
-  // Таңдалған жылға сәйкес оқиғалар
   const selectedEvents = timelineData.find(
     (item) => item.year.toString() === selectedYear
   );
 
   return (
+    <div className="containerAA"> 
+    <Link to="/Chatpage" >
+             <img src="https://cdn-icons-png.freepik.com/512/3114/3114883.png" alt="" width={40} height={40} />
+            </Link>
     <div className="containerA">
+      
       <h1 className="title">Интерактивті Уақыт Сызығы</h1>
 
       <div className="selector-wrapper">
@@ -223,6 +326,7 @@ export default function OnePage() {
       ) : (
         <p className="no-selection">Жылды таңдаңыз, оқиғалар осында шығады.</p>
       )}
+    </div>
     </div>
   );
 }

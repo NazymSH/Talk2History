@@ -173,4 +173,89 @@ background-color: #3498db;
 /* }
 .quiz-container p{
   font-size: 67px;
-} */
+} *//* ==================== Адаптивтік стильдер ==================== */
+
+/* Планшетке (max-width: 1024px) */
+@media screen and (max-width: 1024px) {
+  .quiz-container h2 {
+    font-size: 36px;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .quiz-containers {
+    grid-template-columns: 1fr; /* Бір баған */
+    padding: 20px;
+  }
+
+  .quiz-containers h3 {
+    font-size: 28px;
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  .answer-button {
+    font-size: 18px;
+    padding: 12px;
+    width: 100%;
+  }
+
+  .figure-button {
+    width: 80%;
+    margin: 20px auto;
+  }
+
+  .figure-button.left,
+  .figure-button.right {
+    left: 0;
+    transform: none;
+    align-self: center;
+  }
+}
+
+/* Телефонға (max-width: 600px) */
+@media screen and (max-width: 600px) {
+  .quiz-container,
+  .quiz-containers,
+  .quiz-containerf {
+    padding: 20px;
+  }
+
+  .quiz-container h2,
+  .quiz-containers h3 {
+    font-size: 24px;
+  }
+
+  .answer-button {
+    font-size: 16px;
+    padding: 10px;
+    width: 100%;
+  }
+
+  .restart-button {
+    width: 100%;
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .figure-button {
+    font-size: 16px;
+    padding: 12px;
+    width: 100%;
+    margin: 15px auto;
+  }
+
+  .figure-button.left::before,
+  .figure-button.right::before {
+    display: none; /* Шариктерді алып тастау */
+  }
+
+  .quiz-containers {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .quiz-container::before {
+    display: none; /* Орталық сызықты жасыру */
+  }
+}

@@ -1,99 +1,4 @@
-/* body {
-  margin: 0;
-  background-color: #f9f4e8;
-} */
-/* 
-.history-container {
-  font-family: 'Georgia', serif;
-  background: linear-gradient(to bottom, #fef9e7, #f9f4e8);
-  padding: 40px;
-  color: #4e342e;
-}
 
-.main-title {
-  font-size: 32px;
-  text-align: center;
-  color: #6d4c41;
-  margin-bottom: 40px;
-}
-
-.stats-grid {
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  margin-bottom: 30px;
-  flex-wrap: wrap;
-}
-
-.stat-card {
-  background: #fff3cd;
-  border: 1px solid #e0c36f;
-  padding: 20px;
-  border-radius: 12px;
-  width: 200px;
-  text-align: center;
-  box-shadow: 3px 3px 10px rgba(0,0,0,0.1);
-  transition: transform 0.2s ease;
-}
-
-.stat-card:hover {
-  transform: translateY(-5px);
-}
-
-.selector-block {
-  text-align: center;
-  margin: 30px 0;
-  font-size: 18px;
-}
-
-.selector-block select {
-  padding: 8px 12px;
-  border-radius: 8px;
-  font-size: 16px;
-  background-color: #fff7e6;
-  border: 1px solid #d4aa70;
-  margin-left: 10px;
-}
-
-.profile-card {
-  background-color: #fffaf0;
-  max-width: 600px;
-  margin: 0 auto 40px;
-  padding: 25px;
-  border-radius: 14px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-  border: 1px solid #e0c36f;
-}
-
-.explore-btn {
-  margin-top: 15px;
-  padding: 12px 24px;
-  background-color: #d4aa70;
-  color: #fff;
-  border: none;
-  font-weight: bold;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-}
-
-.explore-btn:hover {
-  background-color: #b88a4d;
-}
-
-.map-frame {
-  margin-top: 40px;
-  border-radius: 16px;
-  overflow: hidden;
-  border: 4px solid #d4aa70;
-}
-
-.map {
-  width: 100%;
-  height: 500px;
-  border: none;
-} */
-/* Негізгі контейнер */
 .history-container {
   font-family: 'Segoe UI', sans-serif;
   padding: 40px;
@@ -103,7 +8,7 @@
   box-sizing: border-box;
 }
 
-/* Тақырып */
+
 .main-title {
   text-align: center;
   font-size: 32px;
@@ -112,7 +17,6 @@
   text-shadow: 1px 1px 4px #38bdf8;
 }
 
-/* Статистика карточкалары */
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -143,7 +47,6 @@
   color: #cbd5e1;
 }
 
-/* Тұлға таңдағыш */
 .selector-block {
   display: flex;
   align-items: center;
@@ -172,7 +75,6 @@
   box-shadow: 0 0 0 3px #38bdf8;
 }
 
-/* Профиль карточкасы */
 .profile-card {
   background-color: #1e293b;
   border-radius: 12px;
@@ -199,7 +101,6 @@
   color: #e2e8f0;
 }
 
-/* Батырма */
 .explore-btn {
   margin-top: 20px;
   padding: 12px 24px;
@@ -217,7 +118,6 @@
   background: linear-gradient(45deg, #0ea5e9, #0284c7);
 }
 
-/* Карта */
 .map-frame {
   margin-top: 40px;
   width: 100%;

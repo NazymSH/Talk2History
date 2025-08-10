@@ -770,7 +770,7 @@ function QuizApp() {
 
       <div className="quiz-container">
 
-< Link to="/AnswerPage" >
+< Link to="/ChatPage" >
              <img src="https://cdn-icons-png.freepik.com/512/3114/3114883.png" alt="" width={40} height={40} />
             </Link>
         <h2>Тұлғаны таңдаңыз:</h2>

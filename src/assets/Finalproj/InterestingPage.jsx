@@ -1,24 +1,24 @@
 
 import React, { useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import './InterestingPage.css';
 
-// ✅ Жаңартылған AudioPlayer
+
 const AudioPlayer = ({ src, title }) => {
   const audioRef = useRef(null);
 
   
   return (
-    <div style={{ marginTop: '20px', textAlign: 'center' }}>
+    <div>
       {title && <p><strong>{title}</strong></p>}
       <audio ref={audioRef} controls>
         <source src={src} type="audio/mpeg" />
         Сіздің браузер бұл аудионы қолдамайды.
-      </audio>
+      </audio> 
     </div>
   );
 };
 
-// 🔽 Барлық тарихи тұлғалар тізімі
 const people = [
   {
     id: 'abai',
@@ -60,7 +60,7 @@ const people = [
     id: 'kenesary',
     name: "Кенесары хан",
     fact: "Кенесары – қазақтың соңғы ханы, Ресей отарына қарсы күрескен.",
-    img: "/images/kenesary.jpg",
+    img: "https://upload.wikimedia.org/wikipedia/kk/a/a8/Ulyhanblack.jpg",
     audio: "/kenesary.mp3",
     iframe:"https://www.youtube.com/embed/X-s1cW7HFlg",
     post: "Тәуелсіздік жолында жан аямай күрестік."
@@ -69,24 +69,19 @@ const people = [
     id: 'napoleon',
     name: "Наполеон Бонапарт",
     fact: "Наполеон — Франция императоры, Еуропаға реформа енгізген қолбасшы.",
-    img: "https://hips.hearstapps.com/hmg-prod/images/gettyimages-544266826.jpg?crop=1xw:0.5625xh;0,0.0994xh",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCegkJ9YvDGqQqHvr008VJVJIdYVYE7k8ReQ&s",
     audio: "/Napoleon.mp3",
+    iframe:"https://www.youtube.com/embed/yfiLDfwp2xY",
     post: "Мүмкін емес — ақымақтың сөздігіне ғана тән сөз."
   },
-  {
-    id: 'anna',
-    name: "Анна Франк",
-    fact: "Анна Франк — Холокост кезінде күнделік жазған еврей қыз.",
-    img: "/images/anna.jpg",
-    audio: "/audio/anna.mp3",
-    post: "Адам табиғатынан жақсы, мен соған сенемін."
-  },
+  
   {
     id: 'shokan',
     name: "Шоқан Уәлиханов",
     fact: "Шоқан – қазақтың тұңғыш ағартушысы, ғалым және саяхатшы.",
     img: "/images/shokan.jpg",
     audio: "/audio/shokan.mp3",
+    iframe:"https://www.youtube.com/embed/RIXMmapSc0o?si=J_4cPAvOlCxtVmxd",
     post: "Ғылым – адамзаттың шамшырағы."
   },
   {
@@ -95,24 +90,20 @@ const people = [
     fact: "Ыбырай – қазақ даласына алғашқы мектеп ашқан ұстаз.",
     img: "/images/ybyrai.jpg",
     audio: "/audio/ybyrai.mp3",
+    iframe:"https://www.youtube.com/embed/mS2DR2uBb2s?si=dNNmKdl5sD4AHAYP",
     post: "Кел, балалар, оқылық!"
   },
-  {
-    id: 'almaz',
-    name: "Алмас батыр (ойдан шығарылған мысал)",
-    fact: "Алмас – жас өрендерге үлгі болатын ойдан шығарылған тарихи батыр.",
-    img: "/images/almas.jpg",
-    audio: "/audio/almas.mp3",
-    post: "Елің үшін қызмет ету – ең үлкен ерлік."
-  },
+ 
 ];
 
-export default function InterestingPage() {
+function InterestingPage() {
   return (
-
-   
+ <> <Link to="/Chatpage" >
+       <img src="https://cdn-icons-png.freepik.com/512/3114/3114883.png" alt="" width={40} height={40} />
+      </Link>
     <div className="interesting-container">
-      
+     
+   
 
 
 
@@ -150,6 +141,7 @@ export default function InterestingPage() {
         
       ))}
     </div>
-  
+  </>
   );
 }
+export default InterestingPage

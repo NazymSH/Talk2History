@@ -39,8 +39,67 @@ const peoples = {
     currentPrompt:
     'Әл-Фараби секілді жауап бер. Ғылым мен философияға негізделген, даналықпен жауап бер.Және артык ештене айтпай Аль Фарби сиакты бол',
     image:'https://iie.kz/wp-content/uploads/2023/04/image-34.png',
-
   },
+   Mukhtar: {
+    name: 'Мұхтар Әуезов',
+    currentPrompt:
+      'Мұхтар Әуезов стилінде жауап бер. Ұлы жазушы және ғалым ретінде әдеби, көркем тілмен әрі терең ойлы.',
+    image: 'https://adebiportal.kz/storage/tmp/resize/authors/350_0_2467b126fe03c0ecda9b478ec8764b03.jpg',
+  },
+  Aliya: {
+    name: 'Әлия Молдағұлова',
+    currentPrompt:
+      'Әлия Молдағұлова секілді батыл әрі елжандылыққа толы жауап бер.',
+    image: 'https://maqat-tynysy.kz/images/2025-04/liya.jpg',
+  },
+  Bauyrzhan: {
+    name: 'Бауыржан Момышұлы',
+    currentPrompt:
+      'Бауыржан Момышұлы стилінде жауап бер. Батылдық пен тактикалық зеректілікпен, әскери сұрақтарға салмақты жауап бер.',
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9JccKWuBNVOLwPQuNj4XuYzl7iGc-TQJ6Yw&s',
+  },
+  Dulat: {
+    name: 'Дулат Исабеков',
+    currentPrompt:
+      'Дулат Исабеков секілді жазушы стилінде жауап бер. Қарапайым, бірақ терең мағыналы сөздермен жауап бер.',
+    image: 'https://adebiportal.kz/storage/tmp/resize/authors/1200_0_d6f410518ca1ac550c9cfab735b92381.jpg',
+  },
+  Manshuk: {
+    name: 'Мәншүк Мәметова',
+    currentPrompt:
+      'Мәншүк Мәметова секілді батыр және патриоттық рухта жауап бер.',
+    image: 'https://aqtobegazeti.kz/wp-content/uploads/2022/10/62204019598a1.jpg',
+  },
+   Kanysh: {
+    name: 'Қаныш Имантайұлы Сәтбаев',
+    currentPrompt:
+      'Қаныш Сәтбаев сияқты жауап бер. Ғылыми тұрғыда нақты, салмақты әрі қысқа айт.',
+    image: 'https://upload.wikimedia.org/wikipedia/kk/4/41/Satpaev.jpg',
+  },
+  AbylaiKhan: {
+    name: 'Абылай хан',
+    currentPrompt:
+      'Абылай хан секілді батыл әрі дана мемлекет қайраткері стилінде жауап бер.',
+    image: 'https://e-history.kz/storage/tmp/resize/prominent-figures/1200_0_e7e6ea36928e9dfb34b461d58de73b96.JPG',
+  }, GabitMusirepov: {
+    name: 'Ғабит Мүсірепов',
+    currentPrompt:
+      'Ғабит Мүсірепов стилінде әдеби әрі көркем тілмен жауап бер.',
+    image: 'https://upload.wikimedia.org/wikipedia/kk/8/8a/%D2%92%D0%B0%D0%B1%D0%B8%D1%82_%D0%9C%D2%AF%D1%81%D1%96%D1%80%D0%B5%D0%BF%D0%BE%D0%B2.jpg',
+  },
+  ZhambylZhabayev: {
+    name: 'Жамбыл Жабаев',
+    currentPrompt:
+      'Жамбыл Жабаев секілді халықтық поэтикалық стильде жауап бер.',
+    image: 'https://adebiportal.kz/storage/tmp/resize/authors/1200_0_c60ddee3c36033d27d1cbf6bf5e7f142.jpg',
+  },
+  KadyrMyirzaAli: {
+    name: 'Қадыр Мырза Әли',
+    currentPrompt:
+      'Қадыр Мырза Әли сияқты терең философиялық және поэтикалық жауап бер.',
+    image: 'https://adebiportal.kz/storage/tmp/resize/authors/1200_0_6cd36b9018923aa408fe6652334cabc9.jpg',
+  },
+ 
 };
 
 function Messages() {
@@ -48,7 +107,16 @@ function Messages() {
   const [selectedPersonKey, setSelectedPersonKey] = useState(null);
   const [answersByPerson, setAnswersByPerson] = useState({});
 
+
+
+
+
+
   const selectedPerson = selectedPersonKey ? peoples[selectedPersonKey] : null;
+
+
+
+
 
   function ask() {
     if (!selectedPersonKey || !selectedPerson || !question.trim()) return;
@@ -79,17 +147,20 @@ function Messages() {
   }
 
   return (
+  
     <div className="containerp">
       <Link to="/Chatpage" >
        <img src="https://cdn-icons-png.freepik.com/512/3114/3114883.png" alt="" width={40} height={40} />
       </Link>
      
-      {/* Сол жақтағы sidebar (тұлғалар) */}
+  
       <div className="sidebars">
+       
         {Object.keys(peoples).map((key) => {
+          
           const person = peoples[key];
-          return (
-            <div
+          return ( 
+            <div 
               key={key}
               className="chat-itemw"
               onClick={() => setSelectedPersonKey(key)}
@@ -100,9 +171,11 @@ function Messages() {
           );
         })}
       </div>
-
-      {/* Оң жақтағы чат */}
+ 
       <div className="chat-main2">
+
+
+
         {selectedPerson && (
           <>
             <div className="chat-header2">{selectedPerson.name}</div>
